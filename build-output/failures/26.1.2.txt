@@ -1,6 +1,6 @@
 Minecraft: 26.1.2
 Mojang manifest entry:
-{"id":"26.1.2","type":"release","url":"https://piston-meta.mojang.com/v1/packages/ece1b4fb8cd0dd62e28f2fd59c933c9b44278b75/26.1.2.json","time":"2026-12-01T06:58:28+00:00","releaseTime":"2026-04-09T10:12:23+00:00","sha1":"ece1b4fb8cd0dd62e28f2fd59c933c9b44278b75","complianceLevel":1}
+{"id":"26.1.2","type":"release","url":"https://piston-meta.mojang.com/v1/packages/2e24cd7bdce60b3877c9099e16bd1da74e5eb6b7/26.1.2.json","time":"2026-12-03T06:56:02+00:00","releaseTime":"2026-04-09T10:12:23+00:00","sha1":"2e24cd7bdce60b3877c9099e16bd1da74e5eb6b7","complianceLevel":1}
 Fabric loader profiles:
 [
   {
@@ -277,5 +277,5 @@ import org.lwjgl.glfw.GLFW;
 	... 30 more
 
 
-BUILD FAILED in 15s
+BUILD FAILED in 18s
 1 actionable task: 1 executed
