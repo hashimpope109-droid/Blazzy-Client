@@ -68,7 +68,6 @@ Fabric loader profiles:
             "size": 95628
     
 Fabric API releases:
-<version>0.149.1+26.1.2</version>
 <version>0.150.0+26.1.2</version>
 <version>0.151.0+26.1.2</version>
 <version>0.152.1+26.1.2</version>
@@ -78,6 +77,7 @@ Fabric API releases:
 <version>0.155.0+26.1.2</version>
 <version>0.155.2+26.1.2</version>
 <version>0.155.3+26.1.2</version>
+<version>0.155.4+26.1.2</version>
 Compile log tail:
   /tmp/blazzy-auto-adapter/src/main/java/gg/blazzy/menu/BlazzyClientMod.java:20: error: cannot find symbol
               GLFW.GLFW_KEY_RIGHT_SHIFT,
@@ -277,5 +277,5 @@ import org.lwjgl.glfw.GLFW;
 	... 30 more
 
 
-BUILD FAILED in 18s
+BUILD FAILED in 23s
 1 actionable task: 1 executed
