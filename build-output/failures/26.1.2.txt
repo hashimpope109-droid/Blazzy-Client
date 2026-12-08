@@ -1,6 +1,6 @@
 Minecraft: 26.1.2
 Mojang manifest entry:
-{"id":"26.1.2","type":"release","url":"https://piston-meta.mojang.com/v1/packages/2e24cd7bdce60b3877c9099e16bd1da74e5eb6b7/26.1.2.json","time":"2026-12-03T06:56:02+00:00","releaseTime":"2026-04-09T10:12:23+00:00","sha1":"2e24cd7bdce60b3877c9099e16bd1da74e5eb6b7","complianceLevel":1}
+{"id":"26.1.2","type":"release","url":"https://piston-meta.mojang.com/v1/packages/622aad95d0a222a6ec3bc96f0d85743d16f75447/26.1.2.json","time":"2026-12-07T06:54:21+00:00","releaseTime":"2026-04-09T10:12:23+00:00","sha1":"622aad95d0a222a6ec3bc96f0d85743d16f75447","complianceLevel":1}
 Fabric loader profiles:
 [
   {
