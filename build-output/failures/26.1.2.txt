@@ -68,7 +68,6 @@ Fabric loader profiles:
             "size": 95628
     
 Fabric API releases:
-<version>0.150.0+26.1.2</version>
 <version>0.151.0+26.1.2</version>
 <version>0.152.1+26.1.2</version>
 <version>0.153.0+26.1.2</version>
@@ -78,6 +77,7 @@ Fabric API releases:
 <version>0.155.2+26.1.2</version>
 <version>0.155.3+26.1.2</version>
 <version>0.155.4+26.1.2</version>
+<version>0.155.5+26.1.2</version>
 Compile log tail:
 	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.lambda$applyToMutableState$0(DefaultProjectStateRegistry.java:443)
 	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.lambda$fromMutableState$1(DefaultProjectStateRegistry.java:450)
@@ -278,4 +278,4 @@ Caused by: java.lang.NumberFormatException: For input string: "3-mojang"
 	... 187 more
 
 
-BUILD FAILED in 9s
+BUILD FAILED in 10s
