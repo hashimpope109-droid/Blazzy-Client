@@ -1,6 +1,6 @@
 Minecraft: 26.1.2
 Mojang manifest entry:
-{"id":"26.1.2","type":"release","url":"https://piston-meta.mojang.com/v1/packages/9dc8776da6b1e945a64be8ff1783f4037ecdd4c5/26.1.2.json","time":"2026-12-15T06:59:59+00:00","releaseTime":"2026-04-09T10:12:23+00:00","sha1":"9dc8776da6b1e945a64be8ff1783f4037ecdd4c5","complianceLevel":1}
+{"id":"26.1.2","type":"release","url":"https://piston-meta.mojang.com/v1/packages/9a11b900cff5fa17b1d3bbfc982ad6566d072362/26.1.2.json","time":"2026-12-16T06:54:57+00:00","releaseTime":"2026-04-09T10:12:23+00:00","sha1":"9a11b900cff5fa17b1d3bbfc982ad6566d072362","complianceLevel":1}
 Fabric loader profiles:
 [
   {
@@ -278,4 +278,4 @@ Caused by: java.lang.NumberFormatException: For input string: "3-mojang"
 	... 187 more
 
 
-BUILD FAILED in 8s
+BUILD FAILED in 12s
