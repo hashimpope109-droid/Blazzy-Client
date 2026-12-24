@@ -278,4 +278,4 @@ Caused by: java.lang.NumberFormatException: For input string: "3-mojang"
 	... 187 more
 
 
-BUILD FAILED in 10s
+BUILD FAILED in 8s
